@@ -11,7 +11,13 @@ calculation, reconciliation, forecasting and reporting, built with Python, MySQL
 > - Nothing here is a regulatory submission or a representation of any company's proprietary
 >   platform. The project demonstrates transferable skills.
 
-![Executive overview](powerbi/mockups/page1_executive_overview.png)
+## Dashboard pages (preview mockups)
+
+| Executive Overview | Clean Energy Analytics |
+|---|---|
+| ![Executive Overview](powerbi/mockups/page1_executive_overview.png) | ![Clean Energy Analytics](powerbi/mockups/page2_clean_energy_analytics.png) |
+| **Carbon Credit Analytics** | **Data Quality & Compliance** |
+| ![Carbon Credit Analytics](powerbi/mockups/page3_carbon_credit_analytics.png) | ![Data Quality & Compliance](powerbi/mockups/page4_data_quality_compliance.png) |
 
 ## Results at a glance (2025 compliance period, simulated)
 
