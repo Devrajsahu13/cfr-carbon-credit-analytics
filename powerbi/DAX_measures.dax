@@ -1,0 +1,111 @@
+// =====================================================================
+// CFR Carbon Credit Analytics - DAX measures
+// Create a blank table named _Measures (Enter Data, one empty column) and
+// add each measure below to it. Table/column names match data/powerbi/*.csv
+// =====================================================================
+
+// ---------------------------------------------------------------- Portfolio
+Clients = DISTINCTCOUNT ( dim_project[client_id] )
+Projects = DISTINCTCOUNT ( dim_project[project_id] )
+
+Credits (t) = SUM ( fact_credits[credits_base_t] )
+
+Creatable Credits (t) =
+CALCULATE ( [Credits (t)], dim_project[registration_status] = "Registered" )
+
+Potential Credits (t) =
+CALCULATE ( [Credits (t)], dim_project[registration_status] <> "Registered" )
+
+Credits EER Scenario (t) = SUM ( fact_credits[credits_eer_scenario_t] )
+EER Election Uplift (t) = [Credits EER Scenario (t)] - [Credits (t)]
+
+// ---------------------------------------------------------------- Revenue
+// dim_price_scenario is a disconnected slicer table (scenario, price_cad)
+Selected Price (CAD) =
+SELECTEDVALUE ( dim_price_scenario[price_cad], 142.19 )   // default = ECCC Q2 2025 average
+
+Potential Revenue (CAD) = [Creatable Credits (t)] * [Selected Price (CAD)]
+
+Revenue Low (CAD)     = [Creatable Credits (t)] * LOOKUPVALUE ( dim_price_scenario[price_cad], dim_price_scenario[scenario], "Low" )
+Revenue High (CAD)    = [Creatable Credits (t)] * LOOKUPVALUE ( dim_price_scenario[price_cad], dim_price_scenario[scenario], "High" )
+Revenue Ceiling (CAD) = [Creatable Credits (t)] * LOOKUPVALUE ( dim_price_scenario[price_cad], dim_price_scenario[scenario], "Ceiling" )
+
+// ---------------------------------------------------------------- Time intelligence
+Credits MTD (t) = TOTALMTD ( [Credits (t)], dim_date[date] )
+Credits QTD (t) = TOTALQTD ( [Credits (t)], dim_date[date] )
+Credits YTD (t) = TOTALYTD ( [Credits (t)], dim_date[date] )
+
+Credits Prev Month (t) = CALCULATE ( [Credits (t)], DATEADD ( dim_date[date], -1, MONTH ) )
+Credits MoM % = DIVIDE ( [Credits (t)] - [Credits Prev Month (t)], [Credits Prev Month (t)] )
+
+Credits 3M Rolling Avg (t) =
+AVERAGEX (
+    DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH ),
+    CALCULATE ( [Credits (t)] )
+)
+
+// ---------------------------------------------------------------- Forecast
+Forecast Credits 2026 (t) = SUM ( fact_forecast_2026[forecast_credits_t] )
+Forecast Revenue 2026 (CAD) = [Forecast Credits 2026 (t)] * [Selected Price (CAD)]
+Forecast vs 2025 % =
+DIVIDE ( [Forecast Credits 2026 (t)] - CALCULATE ( [Credits (t)], dim_date[year] = 2025 ),
+         CALCULATE ( [Credits (t)], dim_date[year] = 2025 ) )
+
+// ---------------------------------------------------------------- Clean energy
+Biogas Produced (m3) = CALCULATE ( SUM ( fact_biogas_daily[biogas_m3] ), fact_biogas_daily[credit_eligible] = TRUE () )
+Biogas Yield (m3/t) = DIVIDE ( [Biogas Produced (m3)], SUM ( fact_biogas_daily[feedstock_tonnes] ) )
+Avg Methane % = AVERAGE ( fact_biogas_daily[methane_pct] )
+Methane Leakage % =
+DIVIDE (
+    SUM ( fact_biogas_daily[methane_leakage_m3] ),
+    SUMX ( fact_biogas_daily, fact_biogas_daily[biogas_m3] * fact_biogas_daily[methane_pct] / 100 )
+)
+
+RNG Produced (m3) = CALCULATE ( SUM ( fact_rng_daily[rng_produced_m3] ), fact_rng_daily[credit_eligible] = TRUE () )
+RNG Energy (GJ) = DIVIDE ( SUM ( fact_rng_daily[energy_content_mj] ), 1000 )
+Avg RNG Purity % = AVERAGE ( fact_rng_daily[methane_purity_pct] )
+RNG Cost per GJ (CAD) = DIVIDE ( SUM ( fact_rng_daily[production_cost_cad] ), [RNG Energy (GJ)] )
+EV Sessions = CALCULATE ( COUNTROWS ( fact_ev_sessions ), fact_ev_sessions[credit_eligible] = TRUE () )
+EV Energy (MWh) = DIVIDE ( CALCULATE ( SUM ( fact_ev_sessions[energy_delivered] ), fact_ev_sessions[credit_eligible] = TRUE () ), 1000 )
+EV kWh per Session = DIVIDE ( [EV Energy (MWh)] * 1000, [EV Sessions] )
+EV Revenue per kWh (CAD) = DIVIDE ( SUM ( fact_ev_sessions[charging_revenue_cad] ), [EV Energy (MWh)] * 1000 )
+Credits per MWh (t) = DIVIDE ( CALCULATE ( [Credits (t)], LEFT ( fact_credits[credit_pathway], 2 ) = "EV" ), [EV Energy (MWh)] )
+
+// ---------------------------------------------------------------- Carbon intensity
+Weighted CI (gCO2e/MJ) =
+DIVIDE ( SUMX ( fact_credits, fact_credits[ci_fuel_gco2e_mj] * fact_credits[energy_mj] ), SUM ( fact_credits[energy_mj] ) )
+Avg CIdiff (gCO2e/MJ) =
+DIVIDE ( SUMX ( fact_credits, fact_credits[ci_diff] * fact_credits[energy_mj] ), SUM ( fact_credits[energy_mj] ) )
+Credits per TJ (t) = DIVIDE ( [Credits (t)], SUM ( fact_credits[energy_mj] ) / 1000000 )
+
+// ---------------------------------------------------------------- Data quality & compliance
+DQ Issues = COUNTROWS ( fact_dq_issues )
+DQ High Severity = CALCULATE ( [DQ Issues], fact_dq_issues[severity] = "High" )
+Records Quarantined = CALCULATE ( COUNTROWS ( fact_credits ), fact_credits[credit_eligible] = FALSE () )
+Quarantine Rate % = DIVIDE ( [Records Quarantined], COUNTROWS ( fact_credits ) )
+
+Reconciliation Exceptions =
+CALCULATE ( COUNTROWS ( fact_regulatory_reports ), fact_regulatory_reports[reconciliation_status] = "Investigate" )
+Missing Reports =
+CALCULATE ( COUNTROWS ( fact_regulatory_reports ), fact_regulatory_reports[reconciliation_status] = "Missing client report" )
+Late Submissions =
+CALCULATE ( COUNTROWS ( fact_regulatory_reports ), fact_regulatory_reports[days_late] > 0 )
+Documentation Gaps =
+CALCULATE ( COUNTROWS ( fact_regulatory_reports ),
+            NOT ISBLANK ( fact_regulatory_reports[supporting_documentation] ),
+            fact_regulatory_reports[supporting_documentation] <> "Complete" )
+Client Variance (t) =
+SUM ( fact_regulatory_reports[client_estimated_credits] ) - SUM ( fact_regulatory_reports[calculated_credits] )
+Client Variance % = DIVIDE ( [Client Variance (t)], SUM ( fact_regulatory_reports[calculated_credits] ) )
+
+Projects Verified % =
+DIVIDE ( CALCULATE ( [Projects], dim_project[verification_status] = "Verified" ), [Projects] )
+
+// Conditional-format helper: 1 = red, 0 = normal
+Exception Flag = IF ( [Reconciliation Exceptions] > 0 || [Missing Reports] > 0, 1, 0 )
+
+// Dynamic title for the visual headers
+Page Subtitle =
+"SIMULATED DATA - ESTIMATED CREDITS | Price scenario: "
+    & SELECTEDVALUE ( dim_price_scenario[scenario], "Base" )
+    & " ($" & FORMAT ( [Selected Price (CAD)], "0.00" ) & "/credit)"
