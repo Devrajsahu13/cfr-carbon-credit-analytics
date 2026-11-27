@@ -1,0 +1,80 @@
+report_id,project_id,compliance_year,reporting_period,client_estimated_credits,submission_deadline,submitted_date,verification_status,supporting_documentation,days_late
+RR001,P01,2025,2025-Q1,310.81,2025-06-30,2025-07-07,Verified,Complete,7
+RR002,P01,2025,2025-Q2,343.24,2025-09-30,2025-09-13,Verified,Complete,0
+RR003,P01,2025,2025-Q3,354.96,2025-12-31,2025-12-28,Verified,Complete,0
+RR004,P01,2025,2025-Q4,327.49,2026-03-31,2026-04-08,Verified,Missing meter calibration cert,8
+RR005,P02,2025,2025-Q1,423.4,2025-06-30,2025-06-21,Verified,Complete,0
+RR006,P02,2025,2025-Q2,1585.46,2025-09-30,2025-09-25,Verified,Missing meter calibration cert,0
+RR007,P02,2025,2025-Q3,492.27,2025-12-31,2026-01-05,Verified,Complete,5
+RR008,P02,2025,2025-Q4,442.43,2026-03-31,2026-03-15,Verified,Complete,0
+RR009,P03,2025,2025-Q1,1167.53,2025-06-30,2025-07-03,In progress,Missing meter calibration cert,3
+RR010,P03,2025,2025-Q2,724.19,2025-09-30,2025-09-10,In progress,Complete,0
+RR011,P03,2025,2025-Q3,751.68,2025-12-31,2026-01-07,In progress,Complete,7
+RR012,P03,2025,2025-Q4,679.03,2026-03-31,2026-03-23,In progress,Complete,0
+RR013,P04,2025,2025-Q1,118.64,2025-06-30,2025-06-29,Verified,Missing feedstock delivery tickets,0
+RR014,P04,2025,2025-Q2,127.79,2025-09-30,2025-10-08,Verified,Complete,8
+RR015,P04,2025,2025-Q3,134.77,2025-12-31,2025-12-11,Verified,Complete,0
+RR016,P04,2025,2025-Q4,125.16,2026-03-31,2026-03-17,Verified,Missing CI approval letter,0
+RR017,P05,2025,2025-Q1,89.95,2025-06-30,2025-06-16,Not started,Complete,0
+RR018,P05,2025,2025-Q2,101.22,2025-09-30,2025-09-10,Not started,Missing feedstock delivery tickets,0
+RR019,P05,2025,2025-Q3,107.18,2025-12-31,2025-12-08,Not started,Missing feedstock delivery tickets,0
+RR020,P05,2025,2025-Q4,97.64,2026-03-31,2026-03-29,Not started,Complete,0
+RR021,P06,2025,2025-Q1,172.18,2025-06-30,2025-07-12,Not started,Complete,12
+RR022,P06,2025,2025-Q2,193.79,2025-09-30,2025-10-07,Not started,Missing feedstock delivery tickets,7
+RR023,P06,2025,2025-Q3,201.49,2025-12-31,2025-12-09,Not started,Complete,0
+RR024,P06,2025,2025-Q4,183.3,2026-03-31,2026-03-11,Not started,Missing CI approval letter,0
+RR025,P07,2025,2025-Q1,2571.98,2025-06-30,2025-06-13,Verified,Missing meter calibration cert,0
+RR026,P07,2025,2025-Q2,2608.37,2025-09-30,2025-09-28,Verified,Missing CI approval letter,0
+RR027,P07,2025,2025-Q3,4162.32,2025-12-31,2025-12-24,Verified,Complete,0
+RR028,P07,2025,2025-Q4,2674.86,2026-03-31,2026-03-29,Verified,Complete,0
+RR029,P08,2025,2025-Q1,3251.28,2025-06-30,2025-07-08,Verified,Complete,8
+RR030,P08,2025,2025-Q2,3350.02,2025-09-30,2025-09-15,Verified,Complete,0
+RR031,P08,2025,2025-Q3,3353.51,2025-12-31,2026-01-06,Verified,Complete,6
+RR032,P08,2025,2025-Q4,3367.63,2026-03-31,2026-03-31,Verified,Missing feedstock delivery tickets,0
+RR033,P09,2025,2025-Q1,684.73,2025-06-30,2025-07-10,In progress,Missing CI approval letter,10
+RR034,P09,2025,2025-Q2,772.12,2025-09-30,2025-09-21,In progress,Missing CI approval letter,0
+RR035,P09,2025,2025-Q3,802.47,2025-12-31,2025-12-23,In progress,Complete,0
+RR036,P09,2025,2025-Q4,733.13,2026-03-31,2026-04-01,In progress,Complete,1
+RR037,P10,2025,2025-Q1,2868.22,2025-06-30,2025-06-07,Verified,Missing CI approval letter,0
+RR038,P10,2025,2025-Q2,2853.53,2025-09-30,2025-10-08,Verified,Missing feedstock delivery tickets,8
+RR039,P10,2025,2025-Q3,2863.71,2025-12-31,2025-12-23,Verified,Complete,0
+RR040,P10,2025,2025-Q4,2910.15,2026-03-31,2026-04-05,Verified,Complete,5
+RR041,P11,2025,2025-Q1,2805.16,2025-06-30,2025-06-14,In progress,Complete,0
+RR042,P11,2025,2025-Q2,2869.38,2025-09-30,2025-09-15,In progress,Complete,0
+RR043,P11,2025,2025-Q3,2986.03,2025-12-31,2025-12-17,In progress,Complete,0
+RR044,P11,2025,2025-Q4,2944.52,2026-03-31,2026-03-17,In progress,Missing meter calibration cert,0
+RR045,P12,2025,2025-Q1,1220.54,2025-06-30,2025-07-03,Verified,Complete,3
+RR046,P12,2025,2025-Q2,1219.54,2025-09-30,2025-09-11,Verified,Complete,0
+RR047,P12,2025,2025-Q3,1238.21,2025-12-31,2025-12-11,Verified,Missing meter calibration cert,0
+RR048,P12,2025,2025-Q4,1205.76,2026-03-31,2026-03-30,Verified,Missing meter calibration cert,0
+RR049,P13,2025,2025-Q1,18.81,2025-06-30,2025-06-26,Verified,Missing meter calibration cert,0
+RR050,P13,2025,2025-Q2,23.5,2025-09-30,2025-09-30,Verified,Complete,0
+RR051,P13,2025,2025-Q3,23.52,2025-12-31,2026-01-07,Verified,Complete,7
+RR052,P13,2025,2025-Q4,19.6,2026-03-31,2026-03-08,Verified,Missing meter calibration cert,0
+RR053,P14,2025,2025-Q1,16.89,2025-06-30,2025-06-16,Verified,Missing meter calibration cert,0
+RR054,P14,2025,2025-Q2,17.87,2025-09-30,2025-09-25,Verified,Missing feedstock delivery tickets,0
+RR055,P14,2025,2025-Q3,20.78,2025-12-31,2025-12-08,Verified,Complete,0
+RR056,P14,2025,2025-Q4,16.02,2026-03-31,2026-04-09,Verified,Missing CI approval letter,9
+RR057,P15,2025,2025-Q1,13.98,2025-06-30,2025-06-11,In progress,Complete,0
+RR058,P15,2025,2025-Q2,17.58,2025-09-30,2025-10-03,In progress,Complete,3
+RR059,P15,2025,2025-Q3,16.48,2025-12-31,2025-12-23,In progress,Complete,0
+RR060,P15,2025,2025-Q4,14.36,2026-03-31,2026-04-05,In progress,Complete,5
+RR061,P16,2025,2025-Q1,0.0,2025-06-30,2025-06-28,Verified,Missing CI approval letter,0
+RR062,P16,2025,2025-Q2,0.0,2025-09-30,2025-10-10,Verified,Missing meter calibration cert,10
+RR063,P16,2025,2025-Q3,0.0,2025-12-31,2025-12-17,Verified,Complete,0
+RR064,P16,2025,2025-Q4,0.0,2026-03-31,2026-03-25,Verified,Complete,0
+RR065,P17,2025,2025-Q1,31.06,2025-06-30,2025-06-16,Verified,Complete,0
+RR066,P17,2025,2025-Q2,42.62,2025-09-30,2025-09-06,Verified,Missing meter calibration cert,0
+RR067,P17,2025,2025-Q3,41.8,2025-12-31,2025-12-29,Verified,Complete,0
+RR068,P17,2025,2025-Q4,48.21,2026-03-31,2026-03-23,Verified,Complete,0
+RR069,P18,2025,2025-Q1,0.0,2025-06-30,2025-06-29,Not started,Missing feedstock delivery tickets,0
+RR070,P18,2025,2025-Q2,0.0,2025-09-30,2025-09-28,Not started,Complete,0
+RR072,P18,2025,2025-Q4,0.0,2026-03-31,2026-03-16,Not started,Complete,0
+RR073,P19,2025,2025-Q1,2.29,2025-06-30,2025-07-10,Verified,Complete,10
+RR074,P19,2025,2025-Q2,2.76,2025-09-30,2025-10-07,Verified,Missing CI approval letter,7
+RR075,P19,2025,2025-Q3,2.92,2025-12-31,2025-12-20,Verified,Missing feedstock delivery tickets,0
+RR076,P19,2025,2025-Q4,2.42,2026-03-31,2026-04-04,Verified,Complete,4
+RR077,P20,2025,2025-Q1,0.0,2025-06-30,2025-06-10,Not started,Missing meter calibration cert,0
+RR078,P20,2025,2025-Q2,0.0,2025-09-30,2025-09-27,Not started,Complete,0
+RR079,P20,2025,2025-Q3,0.0,2025-12-31,2025-12-20,Not started,Missing CI approval letter,0
+RR080,P20,2025,2025-Q4,0.0,2026-03-31,2026-04-06,Not started,Complete,6

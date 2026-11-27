@@ -1,0 +1,893 @@
+table,record_id,column,issue_type,severity,action_taken,original_value,corrected_value
+biogas_production,BG01292,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01321,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01554,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01177,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01936,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG02141,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01972,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01513,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00805,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG02186,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00469,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00347,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01288,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00938,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00031,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00535,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01220,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG01698,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG02132,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG02101,*,duplicate_record,Medium,Removed exact duplicate row,,
+biogas_production,BG00306,*,conflicting_duplicate_id,High,Removed later version; needs client confirmation,,
+biogas_production,BG01966,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-05-21 00:00:00
+biogas_production,BG00158,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-06-07 00:00:00
+biogas_production,BG00640,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-10-02 00:00:00
+biogas_production,BG01480,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01,2025-01-20 00:00:00
+biogas_production,BG00258,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01,2025-09-15 00:00:00
+biogas_production,BG01899,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01,2025-03-15 00:00:00
+biogas_production,BG02113,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30,2025-10-15 00:00:00
+biogas_production,BG00998,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05,2025-09-25 00:00:00
+biogas_production,BG01050,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),453017.0,12828.0
+biogas_production,BG02057,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),90352.7,2558.5
+biogas_production,BG01575,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),114529.1,3243.1
+biogas_production,BG01393,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),143631.9,4067.2
+biogas_production,BG01256,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),135234.1,3829.4
+biogas_production,BG01969,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),96645.7,2736.7
+biogas_production,BG01877,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),78557.6,2224.5
+biogas_production,BG01779,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),112968.2,3198.9
+biogas_production,BG00713,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),377351.7,10685.4
+biogas_production,BG01163,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),134224.1,3800.8
+biogas_production,BG00284,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),147322.3,4171.7
+biogas_production,BG01988,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),98669.3,2794.0
+biogas_production,BG00306,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),151270.5,4283.5
+biogas_production,BG01546,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),124406.6,3522.8
+biogas_production,BG00915,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),573051.6,16227.0
+biogas_production,BG00027,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),137384.8,3890.3
+biogas_production,BG01911,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),94971.8,2689.3
+biogas_production,BG00922,biogas_m3,incorrect_unit,Medium,Converted ft3 -> m3 (/35.3147),563506.1,15956.7
+biogas_production,BG01130,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-271.7,
+biogas_production,BG01011,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-1592.9,
+biogas_production,BG00398,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-1350.4,
+biogas_production,BG00044,feedstock_tonnes,negative_value,High,Set to null; imputed,-177.43,
+biogas_production,BG01283,feedstock_tonnes,negative_value,High,Set to null; imputed,-189.82,
+biogas_production,BG01278,feedstock_tonnes,negative_value,High,Set to null; imputed,-189.24,
+biogas_production,BG00390,biogas_m3,outlier,High,Quarantined - robust z > 6.0; investigate with client,100308.3,
+biogas_production,BG02142,biogas_m3,outlier,High,Quarantined - robust z > 6.0; investigate with client,20595.03,
+biogas_production,BG00033,biogas_m3,outlier,High,Quarantined - robust z > 6.0; investigate with client,38488.35,
+biogas_production,BG01496,biogas_m3,outlier,High,Quarantined - robust z > 6.0; investigate with client,32653.89,
+biogas_production,BG01588,feedstock_tonnes,outlier,High,Quarantined - robust z > 6.0; investigate with client,2824.81,
+biogas_production,BG00807,feedstock_tonnes,outlier,High,Quarantined - robust z > 6.0; investigate with client,1181.66,
+biogas_production,BG01338,biogas_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+biogas_production,BG00821,biogas_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+biogas_production,BG01498,biogas_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+biogas_production,BG01413,biogas_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+biogas_production,BG01674,biogas_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+biogas_production,BG01422,biogas_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+biogas_production,BG01993,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,61.79
+biogas_production,BG01417,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,57.45
+biogas_production,BG01637,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,61.6
+biogas_production,BG01652,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,62.44
+biogas_production,BG01535,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,61.55
+biogas_production,BG01904,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,62.34
+biogas_production,BG00073,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,58.155
+biogas_production,BG01668,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,62.44
+biogas_production,BG01973,methane_pct,missing_value,Low,Imputed project-month median (analytics only),,61.615
+biogas_production,BG00091,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,184.25
+biogas_production,BG00780,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,120.42
+biogas_production,BG00044,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,180.86
+biogas_production,BG00339,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,181.48
+biogas_production,BG01283,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,190.6
+biogas_production,BG00211,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,175.705
+biogas_production,BG00355,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,181.48
+biogas_production,BG01278,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,190.6
+biogas_production,BG01676,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,239.545
+biogas_production,BG02039,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,280.18
+biogas_production,BG01486,feedstock_tonnes,missing_value,Low,Imputed project-month median (analytics only),,237.535
+biogas_production,BG00738,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,1366.65
+biogas_production,BG01130,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,384.4
+biogas_production,BG01011,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,1568.5
+biogas_production,BG00398,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,1330.7
+biogas_production,BG01634,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,401.9
+biogas_production,BG01063,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,1518.2
+rng_production,RN00366,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00538,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN01752,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00799,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN01319,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00076,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN02081,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN01454,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00989,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN02094,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00516,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00145,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN01548,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00120,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN02129,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00915,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN01249,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00617,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00184,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00954,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN00041,*,duplicate_record,Medium,Removed exact duplicate row,,
+rng_production,RN02180,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-12-21 00:00:00
+rng_production,RN00184,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01,2025-07-03 00:00:00
+rng_production,RN01837,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025,2025-01-12 00:00:00
+rng_production,RN00536,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025,2025-06-20 00:00:00
+rng_production,RN00097,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30,2025-04-07 00:00:00
+rng_production,RN01287,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01,2025-07-11 00:00:00
+rng_production,RN00239,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-08-27 00:00:00
+rng_production,RN02164,record_date,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025,2025-12-05 00:00:00
+rng_production,RN01006,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-1572.6,
+rng_production,RN00119,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-15313.4,
+rng_production,RN00171,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-13879.5,
+rng_production,RN01775,electricity_consumed_kwh,negative_value,High,Set to null; imputed,-7415.5,
+rng_production,RN00390,transport_diesel_l,negative_value,High,Set to null; imputed,-69.7,
+rng_production,RN00228,transport_diesel_l,negative_value,High,Set to null; imputed,-63.8,
+rng_production,RN01473,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN02180,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00566,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00370,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01919,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN02085,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00851,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00240,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01196,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00224,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00717,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00495,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00100,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01282,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01636,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00672,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00759,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01595,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01364,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00972,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00627,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00217,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00248,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01499,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN02126,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00025,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00175,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN00445,rng_produced_m3,zero_value_downtime,Info,Kept - zero output (downtime); no credits,,
+rng_production,RN01664,rng_produced_m3,outlier,High,Quarantined - robust z > 6.0; investigate with client,209655.39,
+rng_production,RN00084,rng_produced_m3,outlier,High,Quarantined - robust z > 6.0; investigate with client,225561.46,
+rng_production,RN01207,production_cost_cad,outlier,High,Quarantined - robust z > 6.0; investigate with client,49359.96,
+rng_production,RN00291,production_cost_cad,outlier,High,Quarantined - robust z > 6.0; investigate with client,90089.81,
+rng_production,RN01786,production_cost_cad,outlier,High,Quarantined - robust z > 6.0; investigate with client,57845.46,
+rng_production,RN00477,production_cost_cad,outlier,High,Quarantined - robust z > 6.0; investigate with client,113978.56,
+rng_production,RN00727,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,32905.5
+rng_production,RN01656,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,16922.1
+rng_production,RN00093,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,25647.3
+rng_production,RN00516,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,31030.5
+rng_production,RN01297,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,10930.7
+rng_production,RN00005,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,25069.9
+rng_production,RN00342,rng_produced_m3,missing_value,Medium,Back-filled from metered pipeline injection,,26274.3
+rng_production,RN02117,pipeline_injection_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+rng_production,RN01012,pipeline_injection_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+rng_production,RN00863,pipeline_injection_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+rng_production,RN01515,pipeline_injection_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+rng_production,RN01953,pipeline_injection_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+rng_production,RN00905,pipeline_injection_m3,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+rng_production,RN00198,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,31974.2,25579.4
+rng_production,RN00136,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,30971.4,24777.1
+rng_production,RN00488,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,40571.6,32457.3
+rng_production,RN00194,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,30202.8,24162.2
+rng_production,RN00395,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,36155.6,28924.5
+rng_production,RN00293,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,33750.5,27000.4
+rng_production,RN00891,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,5106.2,4085.0
+rng_production,RN00012,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,32720.8,26176.6
+rng_production,RN00149,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,32091.2,25673.0
+rng_production,RN01763,pipeline_injection_m3,injection_exceeds_production,High,Capped injection at production; possible double claim,20589.8,16471.8
+rng_production,RN00841,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,126120.0,153805.0
+rng_production,RN01664,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,668489.0,7966905.0
+rng_production,RN01673,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,23334.0,661018.0
+rng_production,RN02117,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,16247.0,460264.0
+rng_production,RN01116,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,525566.0,445394.0
+rng_production,RN00286,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,1104753.0,936233.0
+rng_production,RN00690,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,48245.0,1366723.0
+rng_production,RN00312,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,37657.0,1066778.0
+rng_production,RN01965,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,391822.0,477831.0
+rng_production,RN00345,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,824019.0,1004902.0
+rng_production,RN00055,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,1027953.0,871146.0
+rng_production,RN00757,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,108289.0,132061.0
+rng_production,RN01839,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,17684.0,500973.0
+rng_production,RN00034,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,35009.0,991762.0
+rng_production,RN00084,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,1066256.0,8571335.0
+rng_production,RN00976,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,158442.0,134273.0
+rng_production,RN00941,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,152812.0,186356.0
+rng_production,RN01753,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,22610.0,640524.0
+rng_production,RN01687,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,23932.0,677966.0
+rng_production,RN01995,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,428424.0,522466.0
+rng_production,RN00182,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,784768.0,957034.0
+rng_production,RN00775,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,119608.0,145863.0
+rng_production,RN00399,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,1377237.0,1167151.0
+rng_production,RN00457,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,1339062.0,1134798.0
+rng_production,RN00334,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,1267037.0,1073758.0
+rng_production,RN00203,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,806450.0,983474.0
+rng_production,RN01992,energy_content_mj,calculation_discrepancy,Medium,Recalculated as rng_produced_m3 x 38 MJ/m3,598199.0,506947.0
+rng_production,RN01693,methane_purity_pct,missing_value,Low,Imputed project-month median (analytics only),,97.305
+rng_production,RN00154,methane_purity_pct,missing_value,Low,Imputed project-month median (analytics only),,97.39
+rng_production,RN01833,methane_purity_pct,missing_value,Low,Imputed project-month median (analytics only),,97.455
+rng_production,RN00622,methane_purity_pct,missing_value,Low,Imputed project-month median (analytics only),,97.62
+rng_production,RN01904,methane_purity_pct,missing_value,Low,Imputed project-month median (analytics only),,97.73
+rng_production,RN01926,methane_purity_pct,missing_value,Low,Imputed project-month median (analytics only),,97.58
+rng_production,RN00490,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,11701.495
+rng_production,RN01264,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,5725.59
+rng_production,RN01861,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,6099.92
+rng_production,RN02152,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,5910.57
+rng_production,RN00386,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,11578.83
+rng_production,RN00655,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,11462.77
+rng_production,RN02101,production_cost_cad,missing_value,Low,Imputed project-month median (analytics only),,5868.095
+rng_production,RN01006,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,1747.3
+rng_production,RN00119,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,14367.8
+rng_production,RN00171,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,14049.0
+rng_production,RN01775,electricity_consumed_kwh,missing_value,Low,Imputed project-month median (analytics only),,8008.3
+rng_production,RN00390,transport_diesel_l,missing_value,Low,Imputed project-month median (analytics only),,68.2
+rng_production,RN00228,transport_diesel_l,missing_value,Low,Imputed project-month median (analytics only),,63.15
+ev_charging_sessions,EV00390,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09368,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12063,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05985,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08347,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12761,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08885,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV14531,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV14949,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04609,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10629,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01682,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00687,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03023,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09041,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00060,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10931,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09387,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04676,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05817,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12147,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03989,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10304,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06387,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00406,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06722,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05996,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06569,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00170,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05910,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02776,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02100,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11408,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10916,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02456,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02526,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11671,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08714,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03108,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05270,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03850,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV14321,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10041,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06656,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00999,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06029,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08822,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01799,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04422,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13560,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12726,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09768,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08216,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03170,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV07486,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV07957,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV14802,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05714,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00024,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13804,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV07190,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05073,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04445,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02552,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02960,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03927,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11994,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11629,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09186,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02624,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03256,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00051,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV07214,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13888,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01717,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01812,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08690,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13553,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06337,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02902,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01379,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV14680,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10994,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10901,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03309,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10038,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06938,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02389,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06841,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV14326,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06864,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09679,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08039,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10445,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV07859,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05707,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10481,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06960,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13643,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02608,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV07301,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11398,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03552,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04392,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13050,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13540,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01368,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV15282,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11133,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06037,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00824,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV03104,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08765,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09287,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08670,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10858,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04113,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00910,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV13008,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12467,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05439,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV06966,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12250,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12397,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12085,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09885,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09650,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01208,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00901,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12391,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV05864,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08048,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08194,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11285,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09784,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08917,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV10732,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08247,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV08692,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02974,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04637,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04961,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04670,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV02797,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV09418,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01766,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV00466,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04352,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV11885,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12840,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV12265,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV04962,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01835,*,duplicate_record,Medium,Removed exact duplicate row,,
+ev_charging_sessions,EV01614,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-02-14 20:54:00
+ev_charging_sessions,EV01022,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-01-29 07:00:00
+ev_charging_sessions,EV09368,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-08-07 12:30:00
+ev_charging_sessions,EV02979,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-03-22 05:06:00
+ev_charging_sessions,EV14902,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-12-18 16:49:00
+ev_charging_sessions,EV09111,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-08-01 11:56:00
+ev_charging_sessions,EV00710,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-01-20 17:50:00
+ev_charging_sessions,EV05470,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-05-17 09:41:00
+ev_charging_sessions,EV12701,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-10-20 13:59:00
+ev_charging_sessions,EV15030,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01 10:00,2025-12-22 19:50:00
+ev_charging_sessions,EV14712,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-12-13 18:49:00
+ev_charging_sessions,EV09805,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-08-17 06:47:00
+ev_charging_sessions,EV11147,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-09-14 12:59:00
+ev_charging_sessions,EV05182,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-05-11 12:41:00
+ev_charging_sessions,EV10636,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-09-04 02:42:00
+ev_charging_sessions,EV12064,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-10-05 23:14:00
+ev_charging_sessions,EV14994,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-12-21 11:35:00
+ev_charging_sessions,EV14021,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-11-25 03:20:00
+ev_charging_sessions,EV02030,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-02-25 19:52:00
+ev_charging_sessions,EV02220,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-03-02 06:19:00
+ev_charging_sessions,EV00229,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-01-07 10:24:00
+ev_charging_sessions,EV09374,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-08-07 14:15:00
+ev_charging_sessions,EV07164,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-06-22 14:34:00
+ev_charging_sessions,EV15147,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-12-26 07:44:00
+ev_charging_sessions,EV14004,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01 10:00,2025-11-24 12:58:00
+ev_charging_sessions,EV14846,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-12-17 09:11:00
+ev_charging_sessions,EV05724,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-05-22 12:17:00
+ev_charging_sessions,EV07846,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01 10:00,2025-07-06 03:07:00
+ev_charging_sessions,EV02810,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-03-18 01:20:00
+ev_charging_sessions,EV03916,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-04-13 01:43:00
+ev_charging_sessions,EV06674,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-06-12 16:36:00
+ev_charging_sessions,EV14732,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-12-14 16:02:00
+ev_charging_sessions,EV03904,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-04-12 17:20:00
+ev_charging_sessions,EV04401,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-04-23 21:21:00
+ev_charging_sessions,EV14060,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-11-26 07:44:00
+ev_charging_sessions,EV02635,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-03-13 05:57:00
+ev_charging_sessions,EV07735,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-07-04 03:21:00
+ev_charging_sessions,EV08631,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-07-22 16:16:00
+ev_charging_sessions,EV08530,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-07-20 11:24:00
+ev_charging_sessions,EV11403,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01 10:00,2025-09-20 05:41:00
+ev_charging_sessions,EV07772,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01 10:00,2025-07-04 17:18:00
+ev_charging_sessions,EV11011,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-09-12 00:51:00
+ev_charging_sessions,EV07817,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-07-05 12:35:00
+ev_charging_sessions,EV12130,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-10-07 12:31:00
+ev_charging_sessions,EV06965,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-06-18 17:23:00
+ev_charging_sessions,EV09199,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-08-03 13:28:00
+ev_charging_sessions,EV07896,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-07-07 01:39:00
+ev_charging_sessions,EV14284,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,N/A 10:00,2025-12-02 04:25:00
+ev_charging_sessions,EV03076,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-03-24 04:29:00
+ev_charging_sessions,EV08013,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2026-07-01 10:00,2025-07-09 10:55:00
+ev_charging_sessions,EV05953,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-05-27 11:41:00
+ev_charging_sessions,EV11989,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-10-03 16:28:00
+ev_charging_sessions,EV09670,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-08-14 01:45:00
+ev_charging_sessions,EV05091,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-05-09 12:22:00
+ev_charging_sessions,EV12990,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-13-05 10:00,2025-10-27 19:43:00
+ev_charging_sessions,EV12393,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,31/12/2025 10:00,2025-10-13 08:44:00
+ev_charging_sessions,EV03284,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-03-29 08:06:00
+ev_charging_sessions,EV11972,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,,2025-10-03 07:18:00
+ev_charging_sessions,EV12092,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-10-06 13:45:00
+ev_charging_sessions,EV01860,session_start,invalid_date,Medium,Recovered from record sequence / timestamps,2025-02-30 10:00,2025-02-21 14:02:00
+ev_charging_sessions,EV12824,session_start,invalid_date,High,Quarantined - date not recoverable,2025-02-30 10:00,
+ev_charging_sessions,EV13392,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,42491.0,42.491
+ev_charging_sessions,EV15070,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,77798.0,77.798
+ev_charging_sessions,EV06045,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,23134.0,23.134
+ev_charging_sessions,EV00132,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,35904.0,35.904
+ev_charging_sessions,EV01256,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,24759.0,24.759
+ev_charging_sessions,EV14504,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,22807.0,22.807
+ev_charging_sessions,EV03592,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,45176.0,45.176
+ev_charging_sessions,EV12214,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,37751.0,37.751
+ev_charging_sessions,EV11280,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,441530.0,441.53
+ev_charging_sessions,EV04662,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,43682.0,43.682
+ev_charging_sessions,EV14085,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,42143.0,42.143
+ev_charging_sessions,EV01348,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,41445.0,41.445
+ev_charging_sessions,EV03551,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,467370.0,467.37
+ev_charging_sessions,EV10269,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,43923.0,43.923
+ev_charging_sessions,EV11650,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,33270.0,33.27
+ev_charging_sessions,EV14252,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,33334.0,33.334
+ev_charging_sessions,EV01116,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,378689.0,378.689
+ev_charging_sessions,EV07289,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,375284.0,375.284
+ev_charging_sessions,EV10787,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,32649.0,32.649
+ev_charging_sessions,EV10639,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,40318.0,40.318
+ev_charging_sessions,EV10323,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,29011.0,29.011
+ev_charging_sessions,EV10393,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,12878.0,12.878
+ev_charging_sessions,EV14029,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,316848.0,316.848
+ev_charging_sessions,EV02530,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,465628.0,465.628
+ev_charging_sessions,EV09535,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,18650.0,18.65
+ev_charging_sessions,EV05309,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,8375.0,8.375
+ev_charging_sessions,EV09192,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,38026.0,38.026
+ev_charging_sessions,EV09514,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,19622.0,19.622
+ev_charging_sessions,EV07618,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,23876.0,23.876
+ev_charging_sessions,EV10939,energy_delivered,incorrect_unit,Medium,Converted Wh -> kWh,12255.0,12.255
+ev_charging_sessions,EV02144,energy_delivered,negative_value,High,Set to null; record quarantined,-43.091,
+ev_charging_sessions,EV07482,energy_delivered,negative_value,High,Set to null; record quarantined,-53.144,
+ev_charging_sessions,EV10606,energy_delivered,negative_value,High,Set to null; record quarantined,-18.298,
+ev_charging_sessions,EV11597,energy_delivered,negative_value,High,Set to null; record quarantined,-200.343,
+ev_charging_sessions,EV02832,energy_delivered,negative_value,High,Set to null; record quarantined,-29.616,
+ev_charging_sessions,EV10480,energy_delivered,negative_value,High,Set to null; record quarantined,-6.353,
+ev_charging_sessions,EV04615,energy_delivered,negative_value,High,Set to null; record quarantined,-61.925,
+ev_charging_sessions,EV11875,energy_delivered,negative_value,High,Set to null; record quarantined,-617.539,
+ev_charging_sessions,EV08203,energy_delivered,negative_value,High,Set to null; record quarantined,-517.551,
+ev_charging_sessions,EV08451,energy_delivered,negative_value,High,Set to null; record quarantined,-300.576,
+ev_charging_sessions,EV12135,energy_delivered,negative_value,High,Set to null; record quarantined,-34.864,
+ev_charging_sessions,EV10850,energy_delivered,negative_value,High,Set to null; record quarantined,-41.093,
+ev_charging_sessions,EV13136,energy_delivered,negative_value,High,Set to null; record quarantined,-15.088,
+ev_charging_sessions,EV08585,energy_delivered,negative_value,High,Set to null; record quarantined,-397.784,
+ev_charging_sessions,EV02110,energy_delivered,negative_value,High,Set to null; record quarantined,-552.956,
+ev_charging_sessions,EV08953,energy_delivered,negative_value,High,Set to null; record quarantined,-12.631,
+ev_charging_sessions,EV03553,energy_delivered,negative_value,High,Set to null; record quarantined,-15.447,
+ev_charging_sessions,EV00204,energy_delivered,negative_value,High,Set to null; record quarantined,-24.127,
+ev_charging_sessions,EV04595,energy_delivered,negative_value,High,Set to null; record quarantined,-21.356,
+ev_charging_sessions,EV02707,energy_delivered,negative_value,High,Set to null; record quarantined,-22.602,
+ev_charging_sessions,EV09129,energy_delivered,negative_value,High,Set to null; record quarantined,-38.215,
+ev_charging_sessions,EV08378,energy_delivered,negative_value,High,Set to null; record quarantined,-396.096,
+ev_charging_sessions,EV02040,energy_delivered,negative_value,High,Set to null; record quarantined,-43.758,
+ev_charging_sessions,EV14150,duration_min,negative_value,High,Set to null; imputed,-24.9,
+ev_charging_sessions,EV00357,duration_min,negative_value,High,Set to null; imputed,-236.3,
+ev_charging_sessions,EV03188,duration_min,negative_value,High,Set to null; imputed,-16.9,
+ev_charging_sessions,EV00217,duration_min,negative_value,High,Set to null; imputed,-350.2,
+ev_charging_sessions,EV12217,duration_min,negative_value,High,Set to null; imputed,-37.0,
+ev_charging_sessions,EV12870,duration_min,negative_value,High,Set to null; imputed,-195.2,
+ev_charging_sessions,EV02939,duration_min,negative_value,High,Set to null; imputed,-254.6,
+ev_charging_sessions,EV03183,duration_min,negative_value,High,Set to null; imputed,-34.0,
+ev_charging_sessions,EV07040,duration_min,negative_value,High,Set to null; imputed,-132.0,
+ev_charging_sessions,EV12119,duration_min,negative_value,High,Set to null; imputed,-32.8,
+ev_charging_sessions,EV01813,duration_min,negative_value,High,Set to null; imputed,-45.2,
+ev_charging_sessions,EV13985,duration_min,negative_value,High,Set to null; imputed,-299.1,
+ev_charging_sessions,EV09625,duration_min,negative_value,High,Set to null; imputed,-47.2,
+ev_charging_sessions,EV08767,duration_min,negative_value,High,Set to null; imputed,-393.8,
+ev_charging_sessions,EV06143,duration_min,negative_value,High,Set to null; imputed,-397.0,
+ev_charging_sessions,EV08780,duration_min,negative_value,High,Set to null; imputed,-54.4,
+ev_charging_sessions,EV00113,duration_min,negative_value,High,Set to null; imputed,-38.7,
+ev_charging_sessions,EV00507,duration_min,negative_value,High,Set to null; imputed,-25.9,
+ev_charging_sessions,EV09777,duration_min,negative_value,High,Set to null; imputed,-347.5,
+ev_charging_sessions,EV07982,duration_min,negative_value,High,Set to null; imputed,-29.6,
+ev_charging_sessions,EV05739,duration_min,negative_value,High,Set to null; imputed,-17.3,
+ev_charging_sessions,EV07590,duration_min,negative_value,High,Set to null; imputed,-241.7,
+ev_charging_sessions,EV06533,duration_min,negative_value,High,Set to null; imputed,-98.5,
+ev_charging_sessions,EV05290,duration_min,missing_value,Low,Recomputed from timestamps,,316.0
+ev_charging_sessions,EV02057,duration_min,missing_value,Low,Recomputed from timestamps,,28.0
+ev_charging_sessions,EV14150,duration_min,missing_value,Low,Recomputed from timestamps,,24.0
+ev_charging_sessions,EV06738,duration_min,missing_value,Low,Recomputed from timestamps,,161.0
+ev_charging_sessions,EV08394,duration_min,missing_value,Low,Recomputed from timestamps,,53.0
+ev_charging_sessions,EV00298,duration_min,missing_value,Low,Recomputed from timestamps,,355.0
+ev_charging_sessions,EV00357,duration_min,missing_value,Low,Recomputed from timestamps,,236.0
+ev_charging_sessions,EV03188,duration_min,missing_value,Low,Recomputed from timestamps,,16.0
+ev_charging_sessions,EV01316,duration_min,missing_value,Low,Recomputed from timestamps,,161.0
+ev_charging_sessions,EV00217,duration_min,missing_value,Low,Recomputed from timestamps,,350.0
+ev_charging_sessions,EV12217,duration_min,missing_value,Low,Recomputed from timestamps,,37.0
+ev_charging_sessions,EV12870,duration_min,missing_value,Low,Recomputed from timestamps,,195.0
+ev_charging_sessions,EV02939,duration_min,missing_value,Low,Recomputed from timestamps,,254.0
+ev_charging_sessions,EV00985,duration_min,missing_value,Low,Recomputed from timestamps,,43.0
+ev_charging_sessions,EV09407,duration_min,missing_value,Low,Recomputed from timestamps,,41.0
+ev_charging_sessions,EV12798,duration_min,missing_value,Low,Recomputed from timestamps,,51.0
+ev_charging_sessions,EV05163,duration_min,missing_value,Low,Recomputed from timestamps,,142.0
+ev_charging_sessions,EV09425,duration_min,missing_value,Low,Recomputed from timestamps,,286.0
+ev_charging_sessions,EV03183,duration_min,missing_value,Low,Recomputed from timestamps,,33.0
+ev_charging_sessions,EV07040,duration_min,missing_value,Low,Recomputed from timestamps,,131.0
+ev_charging_sessions,EV12739,duration_min,missing_value,Low,Recomputed from timestamps,,196.0
+ev_charging_sessions,EV14568,duration_min,missing_value,Low,Recomputed from timestamps,,252.0
+ev_charging_sessions,EV12119,duration_min,missing_value,Low,Recomputed from timestamps,,32.0
+ev_charging_sessions,EV01813,duration_min,missing_value,Low,Recomputed from timestamps,,45.0
+ev_charging_sessions,EV13985,duration_min,missing_value,Low,Recomputed from timestamps,,299.0
+ev_charging_sessions,EV09625,duration_min,missing_value,Low,Recomputed from timestamps,,47.0
+ev_charging_sessions,EV08767,duration_min,missing_value,Low,Recomputed from timestamps,,393.0
+ev_charging_sessions,EV13343,duration_min,missing_value,Low,Recomputed from timestamps,,366.0
+ev_charging_sessions,EV08468,duration_min,missing_value,Low,Recomputed from timestamps,,22.0
+ev_charging_sessions,EV09925,duration_min,missing_value,Low,Recomputed from timestamps,,19.0
+ev_charging_sessions,EV10486,duration_min,missing_value,Low,Recomputed from timestamps,,15.0
+ev_charging_sessions,EV09459,duration_min,missing_value,Low,Recomputed from timestamps,,21.0
+ev_charging_sessions,EV10034,duration_min,missing_value,Low,Recomputed from timestamps,,22.0
+ev_charging_sessions,EV06143,duration_min,missing_value,Low,Recomputed from timestamps,,397.0
+ev_charging_sessions,EV13001,duration_min,missing_value,Low,Recomputed from timestamps,,47.0
+ev_charging_sessions,EV14061,duration_min,missing_value,Low,Recomputed from timestamps,,169.0
+ev_charging_sessions,EV08780,duration_min,missing_value,Low,Recomputed from timestamps,,54.0
+ev_charging_sessions,EV09924,duration_min,missing_value,Low,Recomputed from timestamps,,32.0
+ev_charging_sessions,EV05839,duration_min,missing_value,Low,Recomputed from timestamps,,106.0
+ev_charging_sessions,EV00766,duration_min,missing_value,Low,Recomputed from timestamps,,403.0
+ev_charging_sessions,EV03062,duration_min,missing_value,Low,Recomputed from timestamps,,99.0
+ev_charging_sessions,EV00113,duration_min,missing_value,Low,Recomputed from timestamps,,38.0
+ev_charging_sessions,EV00457,duration_min,missing_value,Low,Recomputed from timestamps,,17.0
+ev_charging_sessions,EV11421,duration_min,missing_value,Low,Recomputed from timestamps,,109.0
+ev_charging_sessions,EV04855,duration_min,missing_value,Low,Recomputed from timestamps,,164.0
+ev_charging_sessions,EV00507,duration_min,missing_value,Low,Recomputed from timestamps,,25.0
+ev_charging_sessions,EV07462,duration_min,missing_value,Low,Recomputed from timestamps,,171.0
+ev_charging_sessions,EV08390,duration_min,missing_value,Low,Recomputed from timestamps,,322.0
+ev_charging_sessions,EV11574,duration_min,missing_value,Low,Recomputed from timestamps,,43.0
+ev_charging_sessions,EV00701,duration_min,missing_value,Low,Recomputed from timestamps,,16.0
+ev_charging_sessions,EV09777,duration_min,missing_value,Low,Recomputed from timestamps,,347.0
+ev_charging_sessions,EV11281,duration_min,missing_value,Low,Recomputed from timestamps,,316.0
+ev_charging_sessions,EV07982,duration_min,missing_value,Low,Recomputed from timestamps,,29.0
+ev_charging_sessions,EV06654,duration_min,missing_value,Low,Recomputed from timestamps,,159.0
+ev_charging_sessions,EV09803,duration_min,missing_value,Low,Recomputed from timestamps,,255.0
+ev_charging_sessions,EV05739,duration_min,missing_value,Low,Recomputed from timestamps,,17.0
+ev_charging_sessions,EV10121,duration_min,missing_value,Low,Recomputed from timestamps,,187.0
+ev_charging_sessions,EV09339,duration_min,missing_value,Low,Recomputed from timestamps,,72.0
+ev_charging_sessions,EV07590,duration_min,missing_value,Low,Recomputed from timestamps,,241.0
+ev_charging_sessions,EV12939,duration_min,missing_value,Low,Recomputed from timestamps,,358.0
+ev_charging_sessions,EV01416,duration_min,missing_value,Low,Recomputed from timestamps,,46.0
+ev_charging_sessions,EV10937,duration_min,missing_value,Low,Recomputed from timestamps,,26.0
+ev_charging_sessions,EV02185,duration_min,missing_value,Low,Recomputed from timestamps,,95.0
+ev_charging_sessions,EV11964,duration_min,missing_value,Low,Recomputed from timestamps,,29.0
+ev_charging_sessions,EV06533,duration_min,missing_value,Low,Recomputed from timestamps,,98.0
+ev_charging_sessions,EV04184,duration_min,missing_value,Low,Recomputed from timestamps,,23.0
+ev_charging_sessions,EV13737,duration_min,missing_value,Low,Recomputed from timestamps,,322.0
+ev_charging_sessions,EV08982,duration_min,missing_value,Low,Recomputed from timestamps,,19.0
+ev_charging_sessions,EV00284,duration_min,missing_value,Low,Recomputed from timestamps,,51.0
+ev_charging_sessions,EV04096,duration_min,missing_value,Low,Recomputed from timestamps,,19.0
+ev_charging_sessions,EV03958,duration_min,missing_value,Low,Recomputed from timestamps,,21.0
+ev_charging_sessions,EV13437,duration_min,missing_value,Low,Recomputed from timestamps,,281.0
+ev_charging_sessions,EV12881,duration_min,missing_value,Low,Recomputed from timestamps,,46.0
+ev_charging_sessions,EV15309,duration_min,missing_value,Low,Recomputed from timestamps,,50.0
+ev_charging_sessions,EV09527,duration_min,missing_value,Low,Recomputed from timestamps,,46.0
+ev_charging_sessions,EV08695,duration_min,missing_value,Low,Recomputed from timestamps,,42.0
+ev_charging_sessions,EV03865,duration_min,missing_value,Low,Recomputed from timestamps,,241.0
+ev_charging_sessions,EV10657,duration_min,missing_value,Low,Recomputed from timestamps,,44.0
+ev_charging_sessions,EV07793,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,41087.0,41.087
+ev_charging_sessions,EV08260,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,30349.0,30.349
+ev_charging_sessions,EV07125,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,39608.0,39.608
+ev_charging_sessions,EV11695,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,20943.0,20.943
+ev_charging_sessions,EV04391,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,48673.0,48.673
+ev_charging_sessions,EV03288,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,36354.0,36.354
+ev_charging_sessions,EV03547,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,37165.0,37.165
+ev_charging_sessions,EV09410,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,55368.0,55.368
+ev_charging_sessions,EV00538,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,23171.0,23.171
+ev_charging_sessions,EV05060,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,213048.0,213.048
+ev_charging_sessions,EV15319,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,26836.0,26.836
+ev_charging_sessions,EV10842,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,23960.0,23.96
+ev_charging_sessions,EV00882,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,43245.0,43.245
+ev_charging_sessions,EV14981,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,10046.0,10.046
+ev_charging_sessions,EV04018,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,19955.0,19.955
+ev_charging_sessions,EV04130,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,14326.0,14.326
+ev_charging_sessions,EV05150,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,47901.0,47.901
+ev_charging_sessions,EV11283,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,35501.0,35.501
+ev_charging_sessions,EV01556,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,11198.0,11.198
+ev_charging_sessions,EV09687,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,45561.0,45.561
+ev_charging_sessions,EV08227,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,537156.0,537.156
+ev_charging_sessions,EV07515,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,276069.0,276.069
+ev_charging_sessions,EV04209,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,43702.0,43.702
+ev_charging_sessions,EV01802,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,533417.0,533.417
+ev_charging_sessions,EV00055,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,681731.0,681.731
+ev_charging_sessions,EV01894,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,46264.0,46.264
+ev_charging_sessions,EV00696,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,41681.0,41.681
+ev_charging_sessions,EV14753,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,56141.0,56.141
+ev_charging_sessions,EV02105,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,306508.0,306.508
+ev_charging_sessions,EV09975,energy_delivered,incorrect_unit,High,Implied power > charger rating; value is Wh labelled kWh -> /1000,11387.0,11.387
+ev_charging_sessions,EV08170,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,5439.76,
+ev_charging_sessions,EV12480,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,357.16,
+ev_charging_sessions,EV11214,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,290.12,
+ev_charging_sessions,EV06584,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,136.8,
+ev_charging_sessions,EV07000,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,66.81,
+ev_charging_sessions,EV11272,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,73.53,
+ev_charging_sessions,EV10590,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,348.27,
+ev_charging_sessions,EV09167,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,290.43,
+ev_charging_sessions,EV15249,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,184.37,
+ev_charging_sessions,EV05870,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,395.54,
+ev_charging_sessions,EV08575,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,2801.5,
+ev_charging_sessions,EV03364,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,453.29,
+ev_charging_sessions,EV12565,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,170.86,
+ev_charging_sessions,EV03272,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,2573.35,
+ev_charging_sessions,EV04784,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,679.28,
+ev_charging_sessions,EV03609,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,224.41,
+ev_charging_sessions,EV04306,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,249.74,
+ev_charging_sessions,EV01621,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,605.35,
+ev_charging_sessions,EV12208,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,476.13,
+ev_charging_sessions,EV02345,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,3735.49,
+ev_charging_sessions,EV01221,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,285.64,
+ev_charging_sessions,EV07395,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,543.26,
+ev_charging_sessions,EV06089,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,62.73,
+ev_charging_sessions,EV13849,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,327.89,
+ev_charging_sessions,EV11837,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,76.52,
+ev_charging_sessions,EV05490,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,98.41,
+ev_charging_sessions,EV09541,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,82.11,
+ev_charging_sessions,EV12966,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,213.82,
+ev_charging_sessions,EV11383,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,377.5,
+ev_charging_sessions,EV01571,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,235.77,
+ev_charging_sessions,EV00780,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,104.38,
+ev_charging_sessions,EV09912,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,107.7,
+ev_charging_sessions,EV11946,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,283.86,
+ev_charging_sessions,EV13464,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,490.49,
+ev_charging_sessions,EV07322,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,145.9,
+ev_charging_sessions,EV04830,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,431.82,
+ev_charging_sessions,EV12070,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,123.97,
+ev_charging_sessions,EV13451,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,465.04,
+ev_charging_sessions,EV07177,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,384.17,
+ev_charging_sessions,EV02075,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,585.01,
+ev_charging_sessions,EV09700,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,405.29,
+ev_charging_sessions,EV05713,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,485.42,
+ev_charging_sessions,EV14671,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,98.51,
+ev_charging_sessions,EV13437,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,6950.53,
+ev_charging_sessions,EV08434,energy_delivered,physically_implausible,High,Quarantined - exceeds charger capability,134.12,
+ev_charging_sessions,EV08170,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,5439.76,
+ev_charging_sessions,EV12480,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,357.16,
+ev_charging_sessions,EV11214,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,290.12,
+ev_charging_sessions,EV10590,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,348.27,
+ev_charging_sessions,EV09167,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,290.43,
+ev_charging_sessions,EV15249,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,184.37,
+ev_charging_sessions,EV05870,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,395.54,
+ev_charging_sessions,EV08575,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,2801.5,
+ev_charging_sessions,EV03364,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,453.29,
+ev_charging_sessions,EV12565,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,170.86,
+ev_charging_sessions,EV03272,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,2573.35,
+ev_charging_sessions,EV04784,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,679.28,
+ev_charging_sessions,EV03609,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,224.41,
+ev_charging_sessions,EV04306,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,249.74,
+ev_charging_sessions,EV01621,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,605.35,
+ev_charging_sessions,EV12208,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,476.13,
+ev_charging_sessions,EV02345,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,3735.49,
+ev_charging_sessions,EV01221,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,285.64,
+ev_charging_sessions,EV07395,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,543.26,
+ev_charging_sessions,EV13849,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,327.89,
+ev_charging_sessions,EV12966,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,213.82,
+ev_charging_sessions,EV11383,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,377.5,
+ev_charging_sessions,EV01571,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,235.77,
+ev_charging_sessions,EV11946,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,283.86,
+ev_charging_sessions,EV13464,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,490.49,
+ev_charging_sessions,EV04830,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,431.82,
+ev_charging_sessions,EV13451,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,465.04,
+ev_charging_sessions,EV07177,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,384.17,
+ev_charging_sessions,EV02075,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,585.01,
+ev_charging_sessions,EV09700,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,405.29,
+ev_charging_sessions,EV05713,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,485.42,
+ev_charging_sessions,EV13437,energy_delivered,outlier,High,Quarantined - robust z > 8; investigate with client,6950.53,
+ev_charging_sessions,EV09058,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06592,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV11844,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06881,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV15350,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV13760,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV05534,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV01694,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV03443,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV00239,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV10547,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV14987,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV14768,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV05166,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV02569,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV00086,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV12782,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV11709,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV01695,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06552,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV01594,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV09831,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV00411,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV04932,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV02746,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV02951,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV10706,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV09660,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV02748,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV13404,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06151,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV14942,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV03759,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV00521,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV11557,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV01475,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV13774,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV12451,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV08584,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV00439,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV14129,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV12817,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV13995,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV01450,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV00468,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06183,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV05301,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV05020,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV12950,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV13565,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV07207,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06263,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV11136,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV04365,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV15194,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV06777,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV04839,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV07655,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV03522,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV11440,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV05641,energy_delivered,missing_value,High,"Quarantined - credit quantity missing, not imputed",,
+ev_charging_sessions,EV09341,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,7.3
+ev_charging_sessions,EV01606,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,9.65
+ev_charging_sessions,EV14378,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV10445,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.85
+ev_charging_sessions,EV13031,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.38
+ev_charging_sessions,EV13791,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV06382,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.525
+ev_charging_sessions,EV00356,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV10280,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,7.3
+ev_charging_sessions,EV02192,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.47
+ev_charging_sessions,EV06770,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,6.995
+ev_charging_sessions,EV12868,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.38
+ev_charging_sessions,EV01983,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.925
+ev_charging_sessions,EV14666,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.545
+ev_charging_sessions,EV05719,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV03402,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.92
+ev_charging_sessions,EV05363,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.39
+ev_charging_sessions,EV05402,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV06872,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.525
+ev_charging_sessions,EV03183,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.92
+ev_charging_sessions,EV15096,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,9.09
+ev_charging_sessions,EV00060,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.525
+ev_charging_sessions,EV06796,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.87
+ev_charging_sessions,EV06661,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,11.87
+ev_charging_sessions,EV10278,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,7.3
+ev_charging_sessions,EV12366,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.13
+ev_charging_sessions,EV09331,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.325
+ev_charging_sessions,EV14000,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.815
+ev_charging_sessions,EV05564,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.39
+ev_charging_sessions,EV04784,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.22
+ev_charging_sessions,EV03913,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV11096,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV13434,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.815
+ev_charging_sessions,EV06279,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.525
+ev_charging_sessions,EV11658,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.555
+ev_charging_sessions,EV08266,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV06599,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.87
+ev_charging_sessions,EV12690,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.13
+ev_charging_sessions,EV02247,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.92
+ev_charging_sessions,EV04548,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.305
+ev_charging_sessions,EV08109,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV14236,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,9.09
+ev_charging_sessions,EV01247,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV06043,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.22
+ev_charging_sessions,EV08239,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV01299,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV09128,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.85
+ev_charging_sessions,EV03217,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.13
+ev_charging_sessions,EV03991,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.735
+ev_charging_sessions,EV09383,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV11084,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,9.2
+ev_charging_sessions,EV04951,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.58
+ev_charging_sessions,EV14972,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.8
+ev_charging_sessions,EV14282,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.23
+ev_charging_sessions,EV14208,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV15260,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.8
+ev_charging_sessions,EV01616,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,9.65
+ev_charging_sessions,EV03754,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV10740,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV08265,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.005
+ev_charging_sessions,EV14255,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.23
+ev_charging_sessions,EV07219,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,8.87
+ev_charging_sessions,EV02945,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV15296,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,13.23
+ev_charging_sessions,EV09616,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,12.325
+ev_charging_sessions,EV07921,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,0.0
+ev_charging_sessions,EV13547,charging_revenue_cad,missing_value,Low,Imputed project-month median (analytics only),,11.88
+cross_table,FAC-QC-03,biogas_to_upgrader_m3,shared_facility_double_count_risk,High,Upgrader volumes excluded from biogas s.95 credits (s.95(2)); RNG credited under RNG project,,
+projects,P06,registration_status,not_registered,High,Credits reported as 'potential' only until registration under the CFR,,
+projects,P20,registration_status,not_registered,High,Credits reported as 'potential' only until registration under the CFR,,
+regulatory_reports,P18 2025-Q3,*,missing_record,High,Report row missing - request from client,,
+regulatory_reports,RR001,submitted_date,late_submission,Medium,Submitted 7 days after s.121 deadline,,
+regulatory_reports,RR004,submitted_date,late_submission,Medium,Submitted 8 days after s.121 deadline,,
+regulatory_reports,RR007,submitted_date,late_submission,Medium,Submitted 5 days after s.121 deadline,,
+regulatory_reports,RR009,submitted_date,late_submission,Medium,Submitted 3 days after s.121 deadline,,
+regulatory_reports,RR011,submitted_date,late_submission,Medium,Submitted 7 days after s.121 deadline,,
+regulatory_reports,RR014,submitted_date,late_submission,Medium,Submitted 8 days after s.121 deadline,,
+regulatory_reports,RR021,submitted_date,late_submission,Medium,Submitted 12 days after s.121 deadline,,
+regulatory_reports,RR022,submitted_date,late_submission,Medium,Submitted 7 days after s.121 deadline,,
+regulatory_reports,RR029,submitted_date,late_submission,Medium,Submitted 8 days after s.121 deadline,,
+regulatory_reports,RR031,submitted_date,late_submission,Medium,Submitted 6 days after s.121 deadline,,
+regulatory_reports,RR033,submitted_date,late_submission,Medium,Submitted 10 days after s.121 deadline,,
+regulatory_reports,RR036,submitted_date,late_submission,Medium,Submitted 1 days after s.121 deadline,,
+regulatory_reports,RR038,submitted_date,late_submission,Medium,Submitted 8 days after s.121 deadline,,
+regulatory_reports,RR040,submitted_date,late_submission,Medium,Submitted 5 days after s.121 deadline,,
+regulatory_reports,RR045,submitted_date,late_submission,Medium,Submitted 3 days after s.121 deadline,,
+regulatory_reports,RR051,submitted_date,late_submission,Medium,Submitted 7 days after s.121 deadline,,
+regulatory_reports,RR056,submitted_date,late_submission,Medium,Submitted 9 days after s.121 deadline,,
+regulatory_reports,RR058,submitted_date,late_submission,Medium,Submitted 3 days after s.121 deadline,,
+regulatory_reports,RR060,submitted_date,late_submission,Medium,Submitted 5 days after s.121 deadline,,
+regulatory_reports,RR062,submitted_date,late_submission,Medium,Submitted 10 days after s.121 deadline,,
+regulatory_reports,RR073,submitted_date,late_submission,Medium,Submitted 10 days after s.121 deadline,,
+regulatory_reports,RR074,submitted_date,late_submission,Medium,Submitted 7 days after s.121 deadline,,
+regulatory_reports,RR076,submitted_date,late_submission,Medium,Submitted 4 days after s.121 deadline,,
+regulatory_reports,RR080,submitted_date,late_submission,Medium,Submitted 6 days after s.121 deadline,,
+regulatory_reports,RR004,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR006,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR009,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR013,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR016,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR018,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR019,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR022,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR024,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR025,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR026,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR032,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR033,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR034,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR037,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR038,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR044,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR047,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR048,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR049,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR052,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR053,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR054,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR056,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR061,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR062,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR066,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR069,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR074,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,
+regulatory_reports,RR075,supporting_documentation,documentation_gap,Medium,Missing feedstock delivery tickets,,
+regulatory_reports,RR077,supporting_documentation,documentation_gap,Medium,Missing meter calibration cert,,
+regulatory_reports,RR079,supporting_documentation,documentation_gap,Medium,Missing CI approval letter,,

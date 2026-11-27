@@ -1,0 +1,10 @@
+compliance_year,reference_ci_liquid,reference_ci_gaseous,default_ci_schedule6,eer_statutory_electricity,observed_avg_credit_price_cad,price_note,source
+2022,89.2,67.8,80,2.5,133.0,ECCC 2022-23 combined average,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2023,89.2,67.8,80,2.5,133.0,ECCC 2022-23 combined average,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2024,87.9,67.8,79,2.5,157.07,ECCC 2024 compliance-year average,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2025,86.6,67.8,78,2.5,142.19,ECCC Q2 2025 quarterly average,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2026,85.3,67.8,77,2.5,,No observed price - use scenarios,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2027,84.0,67.8,76,2.5,,No observed price - use scenarios,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2028,82.7,67.8,74,2.5,,No observed price - use scenarios,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2029,81.4,67.8,73,2.5,,No observed price - use scenarios,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"
+2030,80.1,67.8,72,2.5,,No observed price - use scenarios,"SOR/2022-140 Sch.1, Sch.6; ECCC credit market reports"

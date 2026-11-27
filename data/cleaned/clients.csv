@@ -1,0 +1,11 @@
+client_id,client_name,hq_province,sector
+C01,Northfield Agri-Energy Ltd. (SIMULATED),ON,Agriculture
+C02,Prairie Bovine Renewables Inc. (SIMULATED),AB,Agriculture
+C03,Laurentian Organics Recovery (SIMULATED),QC,Waste management
+C04,Saskatoon Hog & Power Co-op (SIMULATED),SK,Agriculture
+C05,Atlantic Water Utilities Corp. (SIMULATED),NS,Municipal utility
+C06,Red River Foods Processing (SIMULATED),MB,Food processing
+C07,Coastal Landfill Gas Partners (SIMULATED),BC,Waste management
+C08,GreenRoute Logistics (SIMULATED),ON,Transportation
+C09,VoltWay Charging Network (SIMULATED),ON,EV charging
+C10,TransCanada Plug Fleet Services (SIMULATED),BC,EV charging

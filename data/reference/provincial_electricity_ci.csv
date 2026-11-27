@@ -1,0 +1,14 @@
+province,electricity_ci_gco2e_mj,s96_ci_used,ev_t_per_mwh_2025_eer_2_5,ev_t_per_mwh_2025_eer_3_4_scenario,source
+ON,14,14.0,0.729,1.0096,SOR/2022-140 Schedule 6 s.9
+QC,5,5.0,0.7614,1.042,SOR/2022-140 Schedule 6 s.9
+NS,224,96.0,0.0,0.2536,SOR/2022-140 Schedule 6 s.9
+NB,89,89.0,0.459,0.7396,SOR/2022-140 Schedule 6 s.9
+MB,7,7.0,0.7542,1.0348,SOR/2022-140 Schedule 6 s.9
+BC,11,11.0,0.7398,1.0204,SOR/2022-140 Schedule 6 s.9
+PE,2,2.0,0.7722,1.0528,SOR/2022-140 Schedule 6 s.9
+SK,237,96.0,0.0,0.2068,SOR/2022-140 Schedule 6 s.9
+AB,218,96.0,0.0,0.2752,SOR/2022-140 Schedule 6 s.9
+NL,16,16.0,0.7218,1.0024,SOR/2022-140 Schedule 6 s.9
+YT,30,30.0,0.6714,0.952,SOR/2022-140 Schedule 6 s.9
+NT,71,71.0,0.5238,0.8044,SOR/2022-140 Schedule 6 s.9
+NU,313,96.0,0.0,0.0,SOR/2022-140 Schedule 6 s.9

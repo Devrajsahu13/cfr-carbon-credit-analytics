@@ -1,0 +1,9 @@
+defect_type,injected,detected,recall_pct
+calculation_discrepancy,25,25,100.0
+duplicate_record,195,195,100.0
+incorrect_unit,78,78,100.0
+injection_exceeds_production,10,10,100.0
+invalid_date,77,77,100.0
+missing_value,236,236,100.0
+negative_value,58,58,100.0
+outlier,57,57,100.0

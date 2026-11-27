@@ -1,0 +1,21 @@
+project_id,client_id,project_type,province,pathway,description,assumed_ci_gco2e_mj,facility_id,registration_status,eligibility,cfr_section,compliance_category,verification_status,ci_basis,registration_date
+P01,C01,Biogas,ON,BIOGAS_S95,Dairy manure digester - boiler fuel,22.0,FAC-ON-01,Registered,Yes,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),Verified,ASSUMPTION - project CI pending s.85 approval,2024-05-15
+P02,C02,Biogas,AB,BIOGAS_S96,Feedlot manure digester - CHP,18.0,FAC-AB-02,Registered,Yes,s.96 biogas to electricity,CC2 - low-CI fuel supply (gaseous class),Verified,ASSUMPTION - project CI pending s.85 approval,2024-09-15
+P03,C03,Biogas,QC,BIOGAS_S95,Food-waste digester - process heat,15.0,FAC-QC-03,Registered,Yes,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),In progress,ASSUMPTION - project CI pending s.85 approval,2024-09-15
+P04,C04,Biogas,SK,BIOGAS_S96,Hog manure digester - CHP,20.0,FAC-SK-04,Registered,Yes,s.96 biogas to electricity,CC2 - low-CI fuel supply (gaseous class),Verified,ASSUMPTION - project CI pending s.85 approval,2024-04-15
+P05,C05,Biogas,NS,BIOGAS_S96,Wastewater sludge digester - CHP,25.0,FAC-NS-05,Registered,Yes,s.96 biogas to electricity,CC2 - low-CI fuel supply (gaseous class),Not started,ASSUMPTION - project CI pending s.85 approval,2024-09-15
+P06,C06,Biogas,MB,BIOGAS_S95,Potato wastewater digester - boiler,24.0,FAC-MB-06,Pending registration,Under review,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),Not started,ASSUMPTION - project CI pending s.85 approval,
+P07,C01,RNG,ON,RNG_S95,Landfill gas upgrading - pipeline,38.0,FAC-ON-07,Registered,Yes,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),Verified,ASSUMPTION - project CI pending s.85 approval,2024-06-15
+P08,C07,RNG,BC,RNG_S95,Landfill gas upgrading - pipeline,35.0,FAC-BC-08,Registered,Yes,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),Verified,ASSUMPTION - project CI pending s.85 approval,2024-08-15
+P09,C03,RNG,QC,RNG_S95,Food-waste biogas upgrading - pipeline,12.0,FAC-QC-03,Registered,Yes,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),In progress,ASSUMPTION - project CI pending s.85 approval,2024-07-15
+P10,C02,RNG,AB,RNG_S99,Dairy RNG - CNG trucks via pipeline contract,10.0,FAC-AB-10,Registered,Yes,s.99(3) RNG to vehicles,CC3 - fuel/energy for vehicles,Verified,ASSUMPTION - project CI pending s.85 approval,2024-09-15
+P11,C08,RNG,ON,RNG_S99,RNG to CNG fleet station,30.0,FAC-ON-11,Registered,Yes,s.99(3) RNG to vehicles,CC3 - fuel/energy for vehicles,In progress,ASSUMPTION - project CI pending s.85 approval,2024-04-15
+P12,C05,RNG,NB,RNG_S95,Landfill gas upgrading - pipeline,40.0,FAC-NB-12,Registered,Yes,s.95 gaseous class,CC2 - low-CI fuel supply (gaseous class),Verified,ASSUMPTION - project CI pending s.85 approval,2024-01-15
+P13,C09,EV,ON,EV_S102,Public DCFC network - Toronto,,,Registered,Yes,s.102 charging-network operator,CC3 - fuel/energy for vehicles,Verified,Schedule 6 s.9 provincial grid CI,2024-05-15
+P14,C09,EV,QC,EV_S102,Public L2/DCFC network - Montreal,,,Registered,Yes,s.102 charging-network operator,CC3 - fuel/energy for vehicles,Verified,Schedule 6 s.9 provincial grid CI,2024-03-15
+P15,C07,EV,BC,EV_S102,Public network - Vancouver,,,Registered,Yes,s.102 charging-network operator,CC3 - fuel/energy for vehicles,In progress,Schedule 6 s.9 provincial grid CI,2024-05-15
+P16,C04,EV,AB,EV_S101,Transit e-bus depot - Calgary,,,Registered,Yes,s.101 charging-site host,CC3 - fuel/energy for vehicles,Verified,Schedule 6 s.9 provincial grid CI,2024-09-15
+P17,C08,EV,ON,EV_S101,Delivery van fleet depot - Mississauga,,,Registered,Yes,s.101 charging-site host,CC3 - fuel/energy for vehicles,Verified,Schedule 6 s.9 provincial grid CI,2024-09-15
+P18,C10,EV,NS,EV_S102,Public network - Halifax,,,Registered,Yes,s.102 charging-network operator,CC3 - fuel/energy for vehicles,Not started,Schedule 6 s.9 provincial grid CI,2024-07-15
+P19,C06,EV,MB,EV_S101,Workplace L2 chargers - Winnipeg,,,Registered,Yes,s.101 charging-site host,CC3 - fuel/energy for vehicles,Verified,Schedule 6 s.9 provincial grid CI,2024-06-15
+P20,C10,EV,SK,EV_S101,Fleet depot - Regina,,,Pending registration,Under review,s.101 charging-site host,CC3 - fuel/energy for vehicles,Not started,Schedule 6 s.9 provincial grid CI,

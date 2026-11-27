@@ -1,0 +1,5 @@
+scenario,price_cad,sort
+Low,133.0,0
+Base,142.19,1
+High,157.07,2
+Ceiling,350.0,3
